@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Kanit";
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+.navbar-main {
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #d90000 !important;
+}
+
+.main-nav-desktop {
+    background-color: #ff6f0e;
+    color: white;
+    display: none !important; 
+}
+
+@media (min-width: 768px) {
+    .main-nav-desktop {
+        display: block !important;
+    }
+}
+
+.main-nav-desktop .nav-link {
+    color: white !important;
+    padding: 15px 20px;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+.main-nav-desktop .nav-link:hover {
+    background-color: #cc5200;
+}
+
+.main-nav-desktop .text-warning {
+    font-weight: bold !important;
+}
+
+.offcanvas-header {
+    background-color: #ff6f0e;
+    color: white;
+}
+
+.offcanvas-body .nav-link {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    font-weight: 500;
+}
+
+.hero-banner {
+    height: 350px;
+    background-image: url("img/banner.png");
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ff6f0e;
+}
+
+.card {
+    border: 1px solid #ddd;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card-price {
+    font-size: 1.2rem;
+    color: #ff392f;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #333;
+    color: #aaa;
+    padding: 40px 0 20px 0;
+    margin-top: 30px;
+}
+
+footer h4 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: #aaa;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #555;
+    font-size: 0.9rem;
+}
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-card {
+    max-width: 450px;
+    width: 100%;
+}
+
+.btn-orange {
+    background-color: #ff8c00;
+    color: white;
+}
+.btn-orange:hover {
+    background-color: #e67e00;
+}
+
+.btn-black {
+    background-color: #000000;
+    color: white;
+}
+.btn-black:hover {
+    background-color: #333333;
+}
+
+.bg-orange {
+    background-color: #ff9800 !important; /* ส้มมาตรฐาน */
+}
+.btn-orange {
+    background-color: #ff5722; /* ส้มเข้มสำหรับปุ่ม */
+    border-color: #ff5722;
+    color: white;
+}
+.btn-orange:hover {
+    background-color: #e64a19; /* ส้มเข้มขึ้นเมื่อชี้ */
+    border-color: #e64a19;
+    color: white;
+}
+.text-orange {
+    color: #ff5722 !important;
+}
+.border-orange {
+    border-color: #ff9800 !important;
+}
+
+.thumb-image {
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.thumb-image:hover {
+    opacity: 1;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
